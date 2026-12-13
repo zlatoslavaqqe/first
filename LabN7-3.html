@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <title>Самостійне завдання 1 — Усі елементи форми</title>
+</head>
+<body>
+  <h2>Самостійне завдання 1. Форма з використанням усіх основних елементів керування</h2>
+
+  <form action="otvet.html" method="post">
+    <p>
+      <label>Логін користувача:
+        <input type="text" name="username" size="30" maxlength="30" value="zlatoslava_cs">
+      </label>
+    </p>
+
+    <p>
+      <label>Пароль доступу:
+        <input type="password" name="pass" size="20" maxlength="16">
+      </label>
+    </p>
+
+    <p>
+      Рівень підготовки:
+      <input type="radio" name="level" value="student" checked> Студент
+      <input type="radio" name="level" value="junior"> Junior-розробник
+      <input type="radio" name="level" value="other"> Інше
+    </p>
+
+    <p>
+      Інструменти та технології:
+      <input type="checkbox" name="tools" value="html_css" checked> HTML / CSS
+      <input type="checkbox" name="tools" value="python" checked> Python
+      <input type="checkbox" name="tools" value="csharp"> C# / .NET
+      <input type="checkbox" name="tools" value="sql"> PostgreSQL
+    </p>
+
+    <p>
+      Місто навчання:
+      <select name="city" size="1">
+        <option value="poltava" selected>Полтава</option>
+        <option value="kyiv">Київ</option>
+        <option value="kharkiv">Харків</option>
+        <option value="lviv">Львів</option>
+      </select>
+    </p>
+
+    <p>
+      Оберіть напрями (можна декілька):<br>
+      <select name="directions" size="4" multiple>
+        <option value="web" selected>Веброзробка</option>
+        <option value="desktop">Десктопні додатки</option>
+        <option value="uiux">Графічний дизайн та UI</option>
+        <option value="gamedev">Ігрові технології</option>
+      </select>
+    </p>
+
+    <p>
+      Короткий коментар:<br>
+      <textarea name="comment" rows="4" cols="50" wrap="virtual">Виконую лабораторну роботу №7 зі створення HTML-форм.</textarea>
+    </p>
+
+    <p>
+      Прикріпити портфоліо або звіт:
+      <input type="file" name="attachment" size="40" accept=".pdf,.zip,.doc,.docx">
+    </p>
+
+    <p>
+      <input type="button" value="Показати поточну дату й час" onclick="alert(new Date());">
+      <input type="reset" value="Очистити">
+      <input type="submit" value="Надіслати">
+    </p>
+  </form>
+</body>
+</html>

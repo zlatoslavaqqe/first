@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <title>Самостійне завдання 2 — Анкета</title>
+</head>
+<body>
+  <h2>Самостійне завдання 2. Форма заповнення анкети учасника</h2>
+
+  <form action="otvet.html" method="post">
+    <table border="2" cellpadding="6" cellspacing="2" bgcolor="#d8f8f8">
+      <tr>
+        <th colspan="3"><font color="#c00000" size="5">Анкета</font></th>
+      </tr>
+      <tr>
+        <td>1.</td>
+        <td>Прізвище</td>
+        <td><input type="text" name="surname" size="35" maxlength="50"></td>
+      </tr>
+      <tr>
+        <td>2.</td>
+        <td>Ім'я, по батькові</td>
+        <td><input type="text" name="fullname" size="35" maxlength="80"></td>
+      </tr>
+      <tr>
+        <td>3.</td>
+        <td>Число і рік народження</td>
+        <td><input type="text" name="birthdate" size="35" maxlength="30"></td>
+      </tr>
+      <tr>
+        <td>4.</td>
+        <td>Домашня адреса</td>
+        <td><input type="text" name="home_address" size="35" maxlength="100"></td>
+      </tr>
+      <tr>
+        <td>5.</td>
+        <td>Місце навчання (роботи)</td>
+        <td><input type="text" name="work_study" size="35" maxlength="100"></td>
+      </tr>
+      <tr>
+        <td>6.</td>
+        <td>Домашній (робочий) телефон</td>
+        <td><input type="text" name="phone" size="35" maxlength="30"></td>
+      </tr>
+      <tr>
+        <td>7.</td>
+        <td>E-mail</td>
+        <td><input type="email" name="email" size="35" maxlength="60"></td>
+      </tr>
+      <tr>
+        <td>8.</td>
+        <td>Область наукових інтересів</td>
+        <td>
+          1. <input type="text" name="interest1" size="30"><br>
+          2. <input type="text" name="interest2" size="30"><br>
+          3. <input type="text" name="interest3" size="30"><br>
+          4. <input type="text" name="interest4" size="30"><br>
+          5. <input type="text" name="interest5" size="30"><br>
+          6. <input type="text" name="interest6" size="30">
+        </td>
+      </tr>
+      <tr>
+        <td colspan="3">
+          <input type="reset" value="Відмінити введення"><br><br>
+          <input type="submit" value="Надіслати дані та перейти до 2 етапу реєстрації">
+        </td>
+      </tr>
+    </table>
+  </form>
+</body>
+</html>

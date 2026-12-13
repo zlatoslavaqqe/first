@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <title>Лабораторна робота №4 — Завдання 4.2</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #eef2f7;
+      margin: 20px;
+    }
+    .marquee-grid {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      align-items: flex-start;
+    }
+    .col-item {
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="marquee-grid">
+
+    <!-- 1. Текст та рисунки коливаються по вертикалі -->
+    <div class="col-item">
+      <marquee direction="up" behavior="alternate" bgcolor="#fff3cd" width="170" height="260" scrollamount="4">
+        <p><font color="#856404"><b>1. Коливання</b></font></p>
+        <img src="image/photo1.jpg" alt="Фото 1" width="120" height="90"><br><br>
+        <font color="#856404" size="3">Текст і фото</font>
+      </marquee>
+    </div>
+
+    <!-- 2. Послідовність рисунків пробігає знизу догори та з'являється знову -->
+    <div class="col-item">
+      <marquee direction="up" behavior="scroll" bgcolor="#d1ecf1" width="170" height="260" scrollamount="5">
+        <img src="image/photo1.jpg" alt="Фото 1" width="120" height="90"><br><br>
+        <img src="image/photo2.jpg" alt="Фото 2" width="120" height="90"><br><br>
+        <img src="image/photo3.jpg" alt="Фото 3" width="120" height="90">
+      </marquee>
+    </div>
+
+    <!-- 3. Послідовність рисунків пробігає згори донизу із зупинкою у границі області -->
+    <div class="col-item">
+      <marquee direction="down" behavior="slide" bgcolor="#d4edda" width="170" height="260" scrollamount="5">
+        <img src="image/photo1.jpg" alt="Фото 1" width="120" height="90"><br><br>
+        <img src="image/photo2.jpg" alt="Фото 2" width="120" height="90"><br><br>
+        <img src="image/photo3.jpg" alt="Фото 3" width="120" height="90">
+      </marquee>
+    </div>
+
+    <!-- 4. Різні режими запізнення (варіант 1) -->
+    <div class="col-item">
+      <marquee direction="up" behavior="scroll" bgcolor="#f8d7da" width="170" height="260" scrollamount="4" scrolldelay="40">
+        <p><font color="#721c24"><b>Затримка 40мс</b></font></p>
+        <font color="#721c24" size="3">Плавніший вертикальний рух тексту.</font>
+      </marquee>
+    </div>
+
+    <!-- 5. Різні режими запізнення (варіант 2) -->
+    <div class="col-item">
+      <marquee direction="up" behavior="scroll" bgcolor="#e2e3e5" width="170" height="260" scrollamount="4" scrolldelay="160">
+        <p><font color="#383d41"><b>Затримка 160мс</b></font></p>
+        <font color="#383d41" size="3">Більша пауза між кроками руху.</font>
+      </marquee>
+    </div>
+
+  </div>
+
+</body>
+</html>

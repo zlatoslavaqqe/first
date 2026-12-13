@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <title>Лабораторна робота №4 — Завдання 4.1</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f9;
+      margin: 20px;
+    }
+    .row-box {
+      margin-bottom: 16px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 1. Коливається з боку в бік -->
+  <div class="row-box">
+    <marquee behavior="alternate" bgcolor="#ffeaa7" height="45" scrollamount="5">
+      <font color="#2d3436" size="4"><b>1. Коливання з боку в бік: веброзробка об’єднує логіку й дизайн.</b></font>
+    </marquee>
+  </div>
+
+  <!-- 2. Пробігає справа наліво та з'являється знову -->
+  <div class="row-box">
+    <marquee direction="left" behavior="scroll" bgcolor="#dfe6e9" height="45" scrollamount="6">
+      <font color="#0984e3" size="4"><i>2. Рух справа наліво: нові матеріали до занять уже додано у репозиторій.</i></font>
+    </marquee>
+  </div>
+
+  <!-- 3. Пробігає зліва направо та зупиняється -->
+  <div class="row-box">
+    <marquee direction="right" behavior="slide" bgcolor="#fab1a0" height="45" scrollamount="6">
+      <font color="#2d3436" size="4"><b>3. Рух зліва направо із зупинкою: перевірте готовність звітів перед здачею.</b></font>
+    </marquee>
+  </div>
+
+  <!-- 4. Різні режими запізнення (рядок 4 — менша затримка / плавніший хід) -->
+  <div class="row-box">
+    <marquee direction="left" behavior="scroll" bgcolor="#55efc4" height="45" scrollamount="4" scrolldelay="40">
+      <font color="#1e272e" size="4">4. Режим запізнення №1 (scrolldelay="40"): швидке оновлення кадру.</font>
+    </marquee>
+  </div>
+
+  <!-- 5. Різні режими запізнення (рядок 5 — більша затримка) -->
+  <div class="row-box">
+    <marquee direction="left" behavior="scroll" bgcolor="#a29bfe" height="45" scrollamount="4" scrolldelay="160">
+      <font color="#ffffff" size="4"><b>5. Режим запізнення №2 (scrolldelay="160"): помітна пауза між кроками.</b></font>
+    </marquee>
+  </div>
+
+</body>
+</html>

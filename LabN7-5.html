@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <title>Самостійне завдання 3 — Замовлення товару</title>
+</head>
+<body>
+  <h2>Самостійне завдання 3. Форма оформлення замовлення на товар</h2>
+
+  <form action="otvet.html" method="post">
+    <p>
+      <label>Номер банківського рахунку:
+        <input type="text" name="account_number" size="30" maxlength="34">
+      </label>
+    </p>
+
+    <p>
+      <label>Особистий номер користувача:
+        <input type="text" name="user_id" size="25" maxlength="20">
+      </label>
+    </p>
+
+    <p>
+      Список товарів (можна обрати один або декілька за допомогою Ctrl / Cmd):<br>
+      <select name="products" size="5" multiple>
+        <option value="mouse">Бездротова миша</option>
+        <option value="keyboard">Механічна клавіатура</option>
+        <option value="headset">Ігрова гарнітура</option>
+        <option value="usb_hub">USB-хаб Type-C</option>
+        <option value="lamp">Настільна LED-лампа</option>
+      </select>
+    </p>
+
+    <p>
+      Вид оплати:<br>
+      <input type="radio" name="payment_type" value="cash" checked> Готівковий розрахунок<br>
+      <input type="radio" name="payment_type" value="cashless"> Безготівковий розрахунок
+    </p>
+
+    <p>
+      Додаткова інформація у відповіді (можна увімкнути будь-яку або обидві опції):<br>
+      <input type="checkbox" name="info_balance" value="yes"> Дані про залишки на рахунку<br>
+      <input type="checkbox" name="info_payments" value="yes"> Список останніх виплат по рахунку
+    </p>
+
+    <p>
+      Довільні коментарі користувача:<br>
+      <textarea name="comments" rows="4" cols="50" wrap="soft"></textarea>
+    </p>
+
+    <p>
+      <input type="reset" value="Очистити">
+      <input type="submit" value="Оформити замовлення">
+    </p>
+  </form>
+</body>
+</html>
