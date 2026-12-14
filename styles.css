@@ -1,0 +1,76 @@
+body {
+  background-color: #f4f7fb;
+  background-image: url("../photoshapes.jpg");
+  background-repeat: repeat;
+  font-family: "Times New Roman", serif;
+  margin: 24px 40px;
+}
+
+.page-wrapper {
+  background-color: rgba(255, 255, 255, 0.94);
+  padding: 24px 32px;
+}
+
+h1 {
+  font-family: Arial, sans-serif;
+  font-size: 28pt;
+  font-weight: bold;
+  font-style: normal;
+  color: #1e3a8a;
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 14pt;
+  font-style: italic;
+  text-indent: 30px;
+  text-align: justify;
+  margin-left: 5%;
+  margin-right: 5%;
+  line-height: 1.5;
+  color: #1f2937;
+}
+
+.nav-links {
+  text-align: center;
+  margin-bottom: 24px;
+  font-family: Arial, sans-serif;
+  font-size: 13pt;
+}
+
+.nav-links a {
+  margin: 0 12px;
+}
+
+a:link {
+  color: #15803d;
+  text-decoration: none;
+}
+
+a:visited {
+  color: #1e3a8a;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #dc2626;
+  text-decoration: underline;
+}
+
+a:active {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.photo-box {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.photo-box img {
+  max-width: 460px;
+  width: 100%;
+  height: auto;
+}
